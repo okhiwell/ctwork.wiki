@@ -1,6 +1,7 @@
 Welcome to the ctwork wiki! This is my daily partner！
 
 # sql
+> 重点针对mysql5.7
 
 # mysql5.7
 
